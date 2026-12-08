@@ -1,6 +1,6 @@
 # Guacamole
 ## Ingredients
-* 2 avocado
-* 1 lime
-* 1tsp salt
+* avocado
+* lemon
+* salt
 ## Instructions
